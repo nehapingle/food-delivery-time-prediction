@@ -1,0 +1,76 @@
+/* General Typography & Custom Styling */
+body {
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+}
+
+.display-1 {
+    font-size: 5rem;
+    font-weight: 800;
+}
+
+.card {
+    border-radius: 12px;
+}
+
+/* ==========================================
+   Leaflet Interactive Map Styles
+   ========================================== */
+#map {
+    z-index: 1;
+    overflow: hidden;
+}
+
+/* Hide default Leaflet routing turn-by-turn text box overlay */
+.leaflet-routing-container {
+    display: none !important;
+}
+
+/* ==========================================
+   Live Order Tracking & Timeline Styles
+   ========================================== */
+.timeline {
+    position: relative;
+    padding-left: 0.5rem;
+}
+
+/* Opacity transitions for inactive vs active timeline steps */
+.opacity-50 {
+    opacity: 0.4;
+    transition: opacity 0.5s ease-in-out;
+}
+
+.opacity-100 {
+    opacity: 1 !important;
+    transition: opacity 0.5s ease-in-out;
+}
+
+/* Badges Base Transition */
+.badge {
+    transition: background-color 0.4s ease, box-shadow 0.4s ease;
+}
+
+/* Active Step Icon Pulse & Glow Effect */
+.bg-active-step {
+    background-color: #dc3545 !important; /* Bootstrap Danger Red */
+    box-shadow: 0 0 12px rgba(220, 53, 69, 0.7);
+    animation: pulse 1.5s infinite ease-in-out;
+}
+
+/* Completed Step Green Highlight */
+.bg-completed-step {
+    background-color: #198754 !important; /* Bootstrap Success Green */
+    box-shadow: 0 0 6px rgba(25, 135, 84, 0.4);
+}
+
+/* Pulse Keyframe Animation */
+@keyframes pulse {
+    0% {
+        transform: scale(1);
+    }
+    50% {
+        transform: scale(1.15);
+    }
+    100% {
+        transform: scale(1);
+    }
+}
